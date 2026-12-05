@@ -22,7 +22,7 @@ Here are some ideas to get you started:
  
  $\text{\color{#762929}that same world that broke you}$
 
- <img width="800" height="800" alt="HYwYSM2bgAAKgSt" src="https://github.com/user-attachments/assets/24afe17c-4b1a-4cc5-9244-78ad43ede158" />
+ <img width="600" height="600" alt="HYwYSM2bgAAKgSt" src="https://github.com/user-attachments/assets/24afe17c-4b1a-4cc5-9244-78ad43ede158" />
 
 
 $\text{\color{#762929}[[[ what'll become of you [[[ once the world burns?}$
